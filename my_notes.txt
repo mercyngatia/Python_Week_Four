@@ -1,0 +1,5 @@
+1. My python file.
+2. Python is simple.
+3. Python is a programming language.
+4. Python can be self taught.
+5. Python is a a good language.
